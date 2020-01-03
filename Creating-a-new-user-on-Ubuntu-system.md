@@ -1,0 +1,1 @@
+https://linuxize.com/post/how-to-create-a-sudo-user-on-ubuntu/
