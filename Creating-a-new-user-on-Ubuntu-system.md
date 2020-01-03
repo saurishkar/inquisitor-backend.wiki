@@ -1,1 +1,1 @@
-https://linuxize.com/post/how-to-create-a-sudo-user-on-ubuntu/
+https://docs.aws.amazon.com/AWSEC2/latest/UserGuide//managing-users.html
