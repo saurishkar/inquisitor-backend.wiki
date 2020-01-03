@@ -1,0 +1,1 @@
+```ssh -i /path/my-key-pair.pem ec2-user@ec2-198-51-100-1.compute-1.amazonaws.com```
