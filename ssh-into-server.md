@@ -1,0 +1,1 @@
+ssh inquisitor@54.172.249.162
