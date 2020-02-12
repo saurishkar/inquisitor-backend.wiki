@@ -1,0 +1,1 @@
+http://robmclarty.com/blog/how-to-install-image-magick-and-setup-paperclip
